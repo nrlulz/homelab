@@ -25,6 +25,8 @@ argocd-apps:
     cluster:
       namespace: argocd
       project: default
+      additionalAnnotations:
+        argocd.argoproj.io/compare-options: ServerSideDiff=true
       source:
         repoURL: https://github.com/nrlulz/homelab
         targetRevision: master
@@ -32,3 +34,6 @@ argocd-apps:
       destination:
         name: in-cluster
         namespace: argocd
+      syncPolicy:
+        syncOptions:
+          - ServerSideApply=true
