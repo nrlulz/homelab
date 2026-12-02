@@ -19,3 +19,9 @@ Restore:
 ## Restoring to a point in time
 
 See [values.yaml](values.yaml)
+
+## Manual failover
+
+Promote the instance named `my-postgres-cluster-2` in the cluster `my-postgres-cluster` to primary
+
+    kubectl cnpg promote my-postgres-cluster my-postgres-cluster-2

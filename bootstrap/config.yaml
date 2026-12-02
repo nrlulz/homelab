@@ -4,6 +4,10 @@ cluster:
 
 machine:
   kubelet:
+    # don't tell me how many pods i can run
+    extraConfig:
+      maxPods: 250
+
     # Extra mount for Longhorn
     extraMounts:
       - destination: /var/mnt/longhorn
@@ -38,20 +42,28 @@ machine:
       allowedKubernetesNamespaces:
         - tuppr
 
+  # Longhorn V2 data engine
+  sysctls:
+    vm.nr_hugepages: "1024"
+  kernel:
+    modules:
+      - name: nvme_tcp
+      - name: vfio_pci
+      - name: uio_pci_generic
+
 ---
 apiVersion: v1alpha1
 kind: VolumeConfig
 name: EPHEMERAL
 provisioning:
-  maxSize: 64GiB
+  maxSize: 64GB
 
 ---
 apiVersion: v1alpha1
-kind: UserVolumeConfig
-name: longhorn
-volumeType: partition
+kind: RawVolumeConfig
+name: longhorn-v2
 provisioning:
   diskSelector:
     match: system_disk
-  minSize: 2GiB
+  minSize: 2GB
   grow: true

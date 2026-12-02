@@ -45,7 +45,7 @@ spec:
     cacheCapacity: {{ .Values.cacheCapacity }}
     cacheStorageClassName: {{ .Values.cacheStorageClassName }}
     cacheAccessModes: {{ .Values.cacheAccessModes }}
-    storageClassName: {{ .Values.replicationStorageClassName }}
+    storageClassName: {{ .Values.replicationSourceStorageClassName }}
     accessModes: {{ .Values.accessModes }}
     moverSecurityContext: {{ .Values.moverSecurityContext | toYaml | nindent 6 }}
     retain: {{ .Values.snapshotRetention | toYaml | nindent 6 }}

@@ -18,7 +18,6 @@ global:
   createDefaultServiceAccount: false
 
 app-template:
-
   controllers:
     calibre:
       containers:
@@ -66,4 +65,7 @@ app-template:
     calibre-library:
       existingClaim: calibre-library
     cwa-book-ingest:
-      existingClaim: calibre-ingest
+      storageClass: longhorn-standard-v2
+      suffix: ingest
+      size: 128Mi
+      accessMode: ReadWriteMany
