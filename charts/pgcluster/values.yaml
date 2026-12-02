@@ -112,7 +112,7 @@ cluster:
 
   storage:
     size: 1Gi
-    storageClass: longhorn-standard
+    storageClass: longhorn-standard-v2
 
   # example: preloading libraries
   ######################################################################################

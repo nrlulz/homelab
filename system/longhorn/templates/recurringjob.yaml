@@ -25,18 +25,3 @@ spec:
   name: hourly-snapshot-cleanup
   retain: 0  # Note: retain value has no effect for this task
   task: snapshot-cleanup
-
----
-apiVersion: longhorn.io/v1beta2
-kind: RecurringJob
-metadata:
-  name: hourly-filesystem-trim
-spec:
-  concurrency: 1
-  cron: 40 * * * *
-  groups:
-  - default
-  - hourly-snapshot
-  name: hourly-filesystem-trim
-  retain: 0
-  task: filesystem-trim

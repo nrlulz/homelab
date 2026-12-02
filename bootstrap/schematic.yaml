@@ -3,5 +3,8 @@ customization:
     officialExtensions:
       - siderolabs/i915
       - siderolabs/intel-ucode
+      # iscsid/iscsiadm for longhorn (even if v2-only)
+      # https://github.com/longhorn/longhorn/issues/14438
       - siderolabs/iscsi-tools
+      # fstrim for longhorn
       - siderolabs/util-linux-tools

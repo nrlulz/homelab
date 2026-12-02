@@ -64,7 +64,7 @@ app-template:
                 port: http
   persistence:
     cache:
-      storageClass: longhorn-ephemeral
+      storageClass: longhorn-standard-v2
       suffix: cache
       size: 8Gi
       accessMode: ReadWriteOnce

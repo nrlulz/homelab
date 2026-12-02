@@ -42,6 +42,9 @@ loki:
     extraEnvFrom:
       - secretRef:
           name: loki
+    persistence:
+      size: 256Mi
+      storageClass: longhorn-standard-v2
   gateway:
     replicas: 0
   write:

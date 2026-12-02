@@ -6,16 +6,17 @@ accessModes:
 
 # the actual PVC
 storageRequest: 1Gi
-storageClassName: longhorn-standard
+storageClassName: longhorn-standard-v2
 
 # the storageclass to use for the src/dest replicated volumes
-replicationStorageClassName: longhorn-ephemeral
+replicationSourceStorageClassName: longhorn-ephemeral-v2
+replicationDestinationStorageClassName: longhorn-ephemeral-v2
 
 # the volumesnapshotclass to use for creating snapshots of the PVC
 volumeSnapshotClassName: longhorn
 
 # the storageclass to use for restic cache volumes
-cacheStorageClassName: longhorn-ephemeral
+cacheStorageClassName: longhorn-ephemeral-v2
 
 # restic cache volume size
 cacheCapacity: 1Gi
