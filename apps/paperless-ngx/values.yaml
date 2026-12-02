@@ -11,9 +11,6 @@ pgcluster:
     storage:
       size: 2Gi
 
-global:
-  createDefaultServiceAccount: false
-
 base:
   defaultPodOptions: &defaultPodOptions
     securityContext:
