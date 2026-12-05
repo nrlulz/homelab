@@ -18,7 +18,7 @@ app-template:
         plex:
           image:
             repository: docker.io/plexinc/pms-docker
-            tag: 1.43.5.11079-b3b13e506-amd64@sha256:32dead43c01e8ff6189504ff0d048b16cf084a1dc37d8906fef8f3537d067e4d
+            tag: 1.43.6.11212-fa660d0cd-amd64@sha256:c2b5bba392ad52194c6bda5ae150d3867a8ab876566a170b8526e275fed9bf98
           env:
             ADVERTISE_IP: "https://plex.neils.house:443,http://192.168.1.28:32400"
             PLEX_UID: "1000"
