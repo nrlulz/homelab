@@ -29,7 +29,7 @@ actual:
         actual:
           image:
             repository: ghcr.io/actualbudget/actual
-            tag: 26.11.0@sha256:06cf186569cf58d93e12659ff1a517b65b5b0ebee7050a3991d4bd8a1d398da6
+            tag: 26.12.0@sha256:8d54b6672b0f006b24280899baa16feb84f68b4e79b14040aaaed4227ebe3316
           securityContext: &securityContext
             allowPrivilegeEscalation: false
             capabilities:
@@ -76,7 +76,7 @@ actual:
 helperBase: &helperBase
   image:
     repository: ghcr.io/psybers/actual-helpers
-    tag: latest@sha256:536d9aefbacdfeca7abf34a10f828e73ec38ecc685cd4d7a8efd28a65db4feb9
+    tag: latest@sha256:2c60fe54ca2c3d14c500ed7ff4280444abcfe3628b7c37ad380698381a5101ed
   securityContext: *securityContext
   env:
     ACTUAL_CACHE_DIR: /cache
