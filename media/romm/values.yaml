@@ -15,7 +15,7 @@ valkey:
   image:
     registry: docker.io
     repository: valkey/valkey
-    tag: 9.1.3-alpine@sha256:bf09d58e96d6b4524a15396b65b242bbe18beebbcc15a04d8ee75ddac62fae0b
+    tag: 9.2.1-alpine@sha256:89a978dab433c98ba6dfcd06cb94a8adb57ccc465306d35e4e03bd3ce5083b66
 
 app-template:
   defaultPodOptions:
@@ -59,7 +59,7 @@ app-template:
         romm:
           image:
             repository: ghcr.io/rommapp/romm
-            tag: 5.4.1@sha256:8677fb7b81b1d3db20b849e989a1dadc2a11159e51eb34a2acdcb01102274edf
+            tag: 5.5.1@sha256:9cf791699654b73f94de5bb4d2433561023f2038738e9b484fe531a54980264b
           securityContext:
             allowPrivilegeEscalation: false
             readOnlyRootFilesystem: false
