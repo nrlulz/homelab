@@ -45,15 +45,17 @@ spec:
     {{- end -}}
     {{- $_ := set $manifest.spec.syncPolicy "syncOptions" $syncOptions }}
 
-    {{/* ignore differences map to list */}}
-    {{- $ignoreDifferences := list -}}
-    {{- range $_, $v := $manifest.spec.ignoreDifferences -}}
-      {{- $ignoreDifferences = append $ignoreDifferences $v -}}
-    {{- end -}}
-    {{- $_ := set $manifest.spec "ignoreDifferences" $ignoreDifferences }}
+    {{- if $manifest.spec.ignoreDifferences }}
+      {{/* ignore differences map to list */}}
+      {{- $ignoreDifferences := list -}}
+      {{- range $_, $v := $manifest.spec.ignoreDifferences -}}
+        {{- $ignoreDifferences = append $ignoreDifferences $v -}}
+      {{- end -}}
+      {{- $_ := set $manifest.spec "ignoreDifferences" $ignoreDifferences }}
+    {{- end }}
 
 ---
-{{ toYaml $manifest }}
+    {{ toYaml $manifest }}
 
   {{ end -}}
 {{- end }}
