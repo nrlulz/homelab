@@ -28,7 +28,7 @@ reclaimPolicy: Delete
 volumeBindingMode: Immediate
 parameters:
   dataEngine: "v2"
-  numberOfReplicas: "1"
+  numberOfReplicas: "2"
 
 ---
 apiVersion: storage.k8s.io/v1
