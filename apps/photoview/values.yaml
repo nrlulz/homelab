@@ -21,7 +21,7 @@ app-template:
         photoview:
           image:
             repository: docker.io/photoview/photoview
-            tag: 2.4.0@sha256:52f01d355a5e20021b79fe8ccd0a72ff1a9d82b7eb008308b211d40760517898
+            tag: 2.4.0@sha256:4fab8bbd09f15e78e2d67a1544c289d62afb15d390c2a138f1367318aedb99e6
           securityContext:
             allowPrivilegeEscalation: false
             capabilities:
