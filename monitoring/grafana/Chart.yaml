@@ -8,5 +8,5 @@ dependencies:
     version: 0.0.0
     repository: file://../../charts/pvc
   - name: grafana
-    version: 15.5.3
+    version: 15.5.4
     repository: oci://ghcr.io/grafana-community/helm-charts
