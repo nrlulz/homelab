@@ -2,12 +2,14 @@
 
 ## `pg_dump`/`pg_restore`ing a database
 
-https://cloudnative-pg.io/documentation/1.27/troubleshooting/#emergency-backup
+ref: https://cloudnative-pg.io/docs/devel/troubleshooting/#emergency-backup
+
+note: $DBNAME is `databaseName` from the chart values
 
 Dump:
 
     kubectl exec $POD -c postgres -- \
-        pg_dump -Fc -c --user $DBUSER --dbname $DBNAME \
+        pg_dump -Fc -c --dbname $DBNAME \
         > something.dump
 
 Restore:
