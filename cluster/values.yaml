@@ -7,11 +7,6 @@ apps:
     - name: bambuddy
 
     - name: immich
-      spec:
-        source:
-          helm:
-            # DEPRECATED: remove when resolved https://github.com/immich-app/immich-charts/issues/428
-            skipSchemaValidation: true
 
     - name: paperless-ngx
 
