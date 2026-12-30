@@ -213,9 +213,17 @@
         "/binhex/arch-qbittorrentvpn/",
         "/binhex/arch-sabnzbdvpn/",
         "/crocodilestick/calibre-web-automated/",
-        "/plexinc/pms-docker/"
+        "/plexinc/pms-docker/",
+        "/tensorchord/cloudnative-vectorchord/"
       ],
       "versioning": "loose"
+    },
+    {
+      // pin postgres major version, use specific version tags, e.g. 18.6-1.1.1
+      "matchPackageNames": [
+        "/tensorchord/cloudnative-vectorchord/"
+      ],
+      "allowedVersions": "/^18\\.\\d+\\-\\d+\\.\\d+\\.\\d+$/"
     },
     {
       // don't use arm tags
