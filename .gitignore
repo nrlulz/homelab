@@ -1,10 +1,12 @@
-.history
-.vscode
-.DS_Store
+# Temp files
 *rendered*.y*ml
+*.t*mp.*
 Chart.lock
-*.tgz
-*.gz
-**/secrets/**
-*.sql
+
+# Big/binary/data files
 *.dump
+*.gz
+*.tgz
+
+# Secrets
+**/secrets/**
