@@ -76,7 +76,7 @@ actual:
 helperBase: &helperBase
   image:
     repository: ghcr.io/psybers/actual-helpers
-    tag: latest@sha256:2c60fe54ca2c3d14c500ed7ff4280444abcfe3628b7c37ad380698381a5101ed
+    tag: latest@sha256:37e9821d77d0b3a5b4ae8a0c89b47577282792b118c8649f5a510de4e7d70d42
   securityContext: *securityContext
   env:
     ACTUAL_CACHE_DIR: /cache
