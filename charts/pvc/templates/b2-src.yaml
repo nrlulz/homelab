@@ -35,7 +35,7 @@ metadata:
 spec:
   sourcePVC: {{ .Values.pvcName }}
   trigger:
-    {{- $h := adler32sum .Values.pvcName | int64 }}
+{{- $h := adler32sum .Values.pvcName | int64 }}
     schedule: "{{ mod $h 60 }} {{ mod (add (div $h 60) 12) 24 }} * * *"
   restic:
     copyMethod: Snapshot

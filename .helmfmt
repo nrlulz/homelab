@@ -1,0 +1,24 @@
+{
+  "rules": {
+    "indent": {
+      "fail": {
+        "disabled": false
+      },
+      "include": {
+        "disabled": false
+      },
+      "printf": {
+        "disabled": false
+      },
+      "template": {
+        "disabled": false
+      },
+      "toYaml": {
+        "disabled": false
+      },
+      "tpl": {
+        "disabled": false
+      }
+    }
+  }
+}

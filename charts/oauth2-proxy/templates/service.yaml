@@ -3,7 +3,7 @@ kind: Service
 metadata:
   name: {{ include "oauth2-proxy.fullname" . }}
   labels:
-    {{- include "oauth2-proxy.labels" . | nindent 4 }}
+{{- include "oauth2-proxy.labels" . | nindent 4 }}
 spec:
   ports:
     - appProtocol: http
@@ -17,5 +17,5 @@ spec:
       protocol: TCP
       targetPort: metrics
   selector:
-    {{- include "oauth2-proxy.selectorLabels" . | nindent 4 }}
+{{- include "oauth2-proxy.selectorLabels" . | nindent 4 }}
   type: ClusterIP

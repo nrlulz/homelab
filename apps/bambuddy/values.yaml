@@ -76,4 +76,3 @@ app-template:
         - path: /app/logs
     tmp:
       type: emptyDir
-

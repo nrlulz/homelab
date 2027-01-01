@@ -79,4 +79,3 @@ app-template:
       type: hostPath
       hostPath: *controllerPath
       hostPathType: CharDevice
-
