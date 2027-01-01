@@ -3,7 +3,7 @@ kind: Ingress
 metadata:
   name: {{ include "oauth2-proxy.fullname" . }}
   labels:
-{{- include "oauth2-proxy.labels" . | nindent 4 }}
+    {{- include "oauth2-proxy.labels" . | nindent 4 }}
 spec:
   ingressClassName: {{ required "ingress.className is required" .Values.ingress.className }}
   rules:
