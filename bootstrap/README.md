@@ -20,9 +20,9 @@ Pulling the image from the generated machine config:
 
     export TALOS_IMAGE=$(yq -r 'select(di==0).machine.install.image' ./generated/controlplane.yaml)
 
-Upgrade nodes one at a time. **Don't forget --preserve=true**!!!
+Upgrade nodes one at a time.
 
-    talosctl upgrade --preserve=true --image $TALOS_IMAGE --nodes 192.168.1.31
+    talosctl upgrade --image $TALOS_IMAGE --nodes 192.168.1.31
 
 Wait for all volumes and apps to get back to healthy status before upgrading the next
 

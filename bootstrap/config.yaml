@@ -8,16 +8,6 @@ machine:
     extraConfig:
       maxPods: 250
 
-    # Extra mount for Longhorn
-    extraMounts:
-      - destination: /var/mnt/longhorn
-        type: bind
-        source: /var/mnt/longhorn
-        options:
-          - bind
-          - rshared
-          - rw
-
   network:
     # Network config
     interfaces:
