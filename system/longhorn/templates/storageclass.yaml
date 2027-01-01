@@ -10,7 +10,6 @@ reclaimPolicy: Delete
 volumeBindingMode: Immediate
 parameters:
   dataEngine: "v2"
-  dataLocality: best-effort
   disableRevisionCounter: "true"
   numberOfReplicas: "2"
   recurringJobSelector: '[{"name": "hourly-snapshot", "isGroup": true}]'
