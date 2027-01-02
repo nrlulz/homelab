@@ -38,10 +38,9 @@ spec:
     {{- $h := adler32sum .Values.pvcName | int64 }}
     schedule: "{{ mod $h 60 }} {{ mod (add (div $h 60) 12) 24 }} * * *"
   restic:
-    copyMethod: Snapshot
+    copyMethod: Clone
     pruneIntervalDays: 7
     repository: "{{ .Values.pvcName }}-volsync-b2"
-    volumeSnapshotClassName: {{ .Values.volumeSnapshotClassName }}
     cacheCapacity: {{ .Values.cacheCapacity }}
     cacheStorageClassName: {{ .Values.cacheStorageClassName }}
     cacheAccessModes: {{ .Values.cacheAccessModes }}
