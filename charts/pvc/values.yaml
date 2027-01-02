@@ -12,9 +12,6 @@ storageClassName: longhorn-standard-v2
 replicationSourceStorageClassName: longhorn-clone-v2
 replicationDestinationStorageClassName: longhorn-ephemeral-v2
 
-# the volumesnapshotclass to use for creating snapshots of the PVC
-volumeSnapshotClassName: longhorn
-
 # the storageclass to use for restic cache volumes
 cacheStorageClassName: longhorn-ephemeral-v2
 
