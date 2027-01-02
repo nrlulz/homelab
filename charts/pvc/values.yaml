@@ -9,7 +9,7 @@ storageRequest: 1Gi
 storageClassName: longhorn-standard-v2
 
 # the storageclass to use for the src/dest replicated volumes
-replicationSourceStorageClassName: longhorn-ephemeral-v2
+replicationSourceStorageClassName: longhorn-clone-v2
 replicationDestinationStorageClassName: longhorn-ephemeral-v2
 
 # the volumesnapshotclass to use for creating snapshots of the PVC
